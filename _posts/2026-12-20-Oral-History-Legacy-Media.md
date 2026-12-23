@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Recovering Oral Histories from Problematic CDs and MiniDiscs: A DPS Data Recovery Journal"
-date: 2026-12-22
+date: 2027-01-14
 author: Laurisa Sastoque, Digital Preservation Training Officer
 image: /assets/lpl.jpg
 ---
